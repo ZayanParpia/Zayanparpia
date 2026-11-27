@@ -80,7 +80,7 @@ Designed and deployed AWS web infrastructure using Terraform, incorporating secu
 
 **Focus:** Cloud architecture, infrastructure as code, access control, and cloud security.
 
-### 3. Corporate Network Simulation — GNS3
+### 3. Corporate Network Simulation — GNS3 (IN PROGRESS)
 
 [View Repository](https://github.com/ZayanParpia/GNS3-Corporate-Network-Simulation)
 
@@ -98,7 +98,7 @@ Developing an enterprise-style network simulation to understand network architec
 
 **Focus:** Network engineering, infrastructure security, and connectivity troubleshooting.
 
-### 4. Python Terminal Chat Application
+### 4. Python Terminal Chat Application (IN PROGRESS)
 
 [View Repository](https://github.com/ZayanParpia/Python-Terminal-Chat-App)
 
