@@ -7,6 +7,26 @@
   <a href="YOUR-PERSONAL-LINKEDIN-URL">LinkedIn</a>
 </p>
 
+## Technologies & Areas of Interest
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,terraform,aws,python,docker,bash,git,github" alt="Linux, Terraform, AWS, Python, Docker, Bash, Git and GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cybersecurity-Security%20%2B-2EA44F?style=for-the-badge&logo=security&logoColor=white" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Networking-TCP%2FIP%20%7C%20VLANs%20%7C%20Routing-2563EB?style=for-the-badge" alt="Networking" />
+  <img src="https://img.shields.io/badge/SIEM-Wazuh-005571?style=for-the-badge" alt="Wazuh SIEM" />
+</p>
+
+**Core areas:**
+- Linux System Administration
+- Cloud Infrastructure & AWS
+- Infrastructure as Code (Terraform)
+- Python Development & Scripting
+- Cybersecurity & Security Operations
+- Networking & Network Architecture
+
 ---
 
 ## About Me
